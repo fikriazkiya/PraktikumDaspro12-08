@@ -26,4 +26,5 @@ public class hitungBalokTanpaFungsi08 {
         System.out.println("Luas permukaan = " + permukaan);
         System.out.println("Volume = " + vol);
     }
+
 }
